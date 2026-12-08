@@ -1,578 +1,535 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meyem Dentikid - Xịt Răng Miệng Chống Sâu Răng Cho Bé Từ 1 Tuổi</title>
-<meta name="description" content="Meyem Dentikid - xịt răng miệng chống sâu răng cho bé từ 1 tuổi. Xylitol, Postbiotic, NaF. Không cay, không cồn, hương nho tự nhiên, bảo vệ răng sữa mỗi ngày.">
-<link rel="icon" type="image/png" href="img/logo.png">
-<link rel="shortcut icon" type="image/png" href="img/logo.png">
-<link rel="apple-touch-icon" href="img/logo.png">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --blue:#2b8ad4;--blue-dark:#1a6bb0;--mint:#4fc3c0;
-  --orange:#ff7a2f;--red:#e63946;--green:#39b54a;
-  --ink:#223040;--muted:#6b7a8d;--bg:#eef6fb;--card:#fff;
-}
-body{font-family:'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
-img{max-width:100%;display:block}
-.wrap{max-width:520px;margin:0 auto;background:#fff;min-height:100vh;position:relative;box-shadow:0 0 40px rgba(0,0,0,.08)}
-.pad{padding:0 16px}
-/* BANDS – nền phân vùng tách biệt từng khối */
-.band{padding:6px 16px 26px}
-.band-prob{background:#fff4f1}
-.band-sol{background:#ffffff}
-.band-cmp{background:#eaf4fc}
-.band-ing{background:#eefaf4}
-.band-info{background:#ffffff}
-.band-use{background:#eaf4fc}
-.band-video{background:linear-gradient(160deg,#1a6bb0,#2b8ad4)}
-.band-combo{background:#fff7ef}
-.band-urgency{background:#ffffff}
-.band-review{background:#f3f9fd}
-.band + .band{border-top:1px solid rgba(0,0,0,.04)}
-h2.sec{font-size:22px;text-align:center;margin:28px 0 6px;color:var(--blue-dark);font-weight:800;line-height:1.3}
-h2.sec span{color:var(--orange)}
-.sub{text-align:center;color:var(--muted);margin-bottom:16px;font-size:15px}
-.btn{display:block;width:100%;border:none;border-radius:50px;padding:16px;font-size:19px;font-weight:800;color:#fff;cursor:pointer;text-align:center;text-decoration:none;box-shadow:0 6px 16px rgba(255,122,47,.4);animation:pulse 1.6s infinite}
-.btn-cta{background:linear-gradient(90deg,#ff8a3d,#ff5e2f)}
-@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.03)}100%{transform:scale(1)}}
-
-/* HERO */
-.hero{background:linear-gradient(160deg,#eaf6ff,#d4ecfb);padding:22px 16px 26px;text-align:center}
-.hero .badge-top{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px}
-.badge-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px}
-.badge-row .brand-logo{height:38px;width:auto;object-fit:contain}
-.badge-row .brand-txt{font-size:17px;font-weight:800;color:var(--green)}
-.badge-row .brand-txt b{color:var(--blue)}
-.hero h1{font-size:27px;font-weight:900;color:var(--blue-dark);line-height:1.25;margin-bottom:8px}
-.hero h1 span{color:var(--orange)}
-.hero .tag{color:var(--mint);font-weight:700;font-size:16px;margin-bottom:14px}
-.hero-img{border-radius:16px;overflow:hidden;margin:12px 0;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,.1);position:relative}
-.slider{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.slider::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:center}
-.slide img{width:100%;display:block}
-.dots{display:flex;gap:7px;justify-content:center;position:absolute;left:0;right:0;bottom:10px}
-.dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.6);box-shadow:0 1px 3px rgba(0,0,0,.3);transition:.25s;cursor:pointer}
-.dots span.on{background:#fff;width:20px;border-radius:4px}
-.slider{cursor:grab}
-.slider.dragging{cursor:grabbing}
-.slider.dragging{scroll-behavior:auto}
-.nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:none;border-radius:50%;background:rgba(255,255,255,.85);color:var(--blue-dark);font-size:24px;line-height:1;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center;z-index:3}
-.nav.prev{left:8px}
-.nav.next{right:8px}
-.nav:active{background:#fff}
-.price-box{margin:14px 0}
-.price-old{color:var(--muted);text-decoration:line-through;font-size:17px;margin-right:8px}
-.price-new{color:var(--red);font-size:34px;font-weight:900}
-.price-off{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:2px 10px;border-radius:6px;vertical-align:middle;margin-left:6px}
-
-/* SOCIAL PROOF */
-.proof{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;background:#fff7ef;padding:12px;margin:0;border-top:1px dashed #ffd4b3;border-bottom:1px dashed #ffd4b3}
-.proof .item{text-align:center}
-.proof .num{font-size:20px;font-weight:900;color:var(--orange)}
-.proof .lbl{font-size:12px;color:var(--muted)}
-.stars{color:#ffb400;font-size:18px}
-
-/* PROBLEM */
-.prob-list{list-style:none;margin:10px 0}
-.prob-list li{background:#fff;border:1px solid #ffe0e0;border-left:4px solid var(--red);border-radius:10px;padding:12px 14px;margin-bottom:10px;font-size:15px}
-.prob-list li b{color:var(--red)}
-
-/* COMPARE */
-.cmp{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.06)}
-.cmp th{background:var(--blue);color:#fff;padding:10px;font-size:14px}
-.cmp td{padding:10px;border-bottom:1px solid #eef2f6;text-align:center}
-.cmp td:first-child{text-align:left;font-weight:600}
-.cmp .yes{color:var(--green);font-weight:800}
-.cmp .no{color:var(--red);font-weight:800}
-.cmp tr:nth-child(even){background:#f7fbfe}
-
-/* FEATURE CARDS */
-.feats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
-.feat{background:#fff;border-radius:14px;padding:16px 12px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.06);border:1px solid #eaf2f8}
-.feat .ic{font-size:34px;margin-bottom:6px}
-.feat .t{font-weight:800;color:var(--blue-dark);font-size:15px;margin-bottom:4px}
-.feat .d{font-size:13px;color:var(--muted)}
-
-/* INFO BLOCK */
-.info{background:#f3f9fd;border-radius:14px;padding:16px;margin:12px 0;font-size:15px}
-.info .row{display:flex;padding:7px 0;border-bottom:1px dashed #d6e6f2}
-.info .row:last-child{border:none}
-.info .k{font-weight:700;color:var(--blue-dark);min-width:120px}
-
-/* COMBO */
-.combo{background:#fff;border:2px solid #e3eef7;border-radius:16px;padding:16px;margin-bottom:12px;position:relative}
-.combo.hot{border-color:var(--orange);box-shadow:0 8px 20px rgba(255,122,47,.18)}
-.combo .flag{position:absolute;top:-11px;left:16px;background:var(--orange);color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:20px}
-.combo h3{color:var(--blue-dark);font-size:18px;margin-bottom:4px}
-.combo .cp{font-size:15px;margin:6px 0}
-.combo .cp .n{color:var(--red);font-weight:900;font-size:24px}
-.combo .cp .o{color:var(--muted);text-decoration:line-through;margin-left:6px;font-size:15px}
-.combo ul{list-style:none;font-size:14px;margin:8px 0;color:var(--muted)}
-.combo ul li:before{content:"✓ ";color:var(--green);font-weight:900}
-
-/* COUNTDOWN */
-.cd-wrap{background:linear-gradient(90deg,#1a6bb0,#2b8ad4);color:#fff;text-align:center;padding:18px 16px;margin:16px 0;border-radius:14px}
-.cd-wrap .ttl{font-weight:700;margin-bottom:10px;font-size:16px}
-.cd{display:flex;justify-content:center;gap:8px}
-.cd .u{background:#fff;color:var(--blue-dark);border-radius:10px;padding:8px 0;min-width:58px}
-.cd .u b{font-size:26px;display:block;font-weight:900}
-.cd .u span{font-size:11px;color:var(--muted)}
-.scarce{text-align:center;color:var(--red);font-weight:700;margin:10px 0;font-size:15px}
-
-/* GUARANTEE */
-.guar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
-.guar .g{background:#eefaf0;border:1px solid #cdeed3;border-radius:12px;padding:12px;text-align:center}
-.guar .g .ic{font-size:28px}
-.guar .g .t{font-weight:700;font-size:13px;color:#2a7d3a;margin-top:4px}
-
-/* REVIEWS */
-.rv-sum{text-align:center;background:#fff7ef;border-radius:14px;padding:16px;margin:12px 0}
-.rv-sum .big{font-size:40px;font-weight:900;color:var(--orange)}
-.rev{background:#fff;border:1px solid #eef2f6;border-radius:12px;padding:14px;margin-bottom:10px}
-.rev .top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.rev .av{width:40px;height:40px;border-radius:50%;background:var(--mint);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
-.rev .nm{font-weight:700;font-size:14px}
-.rev .tm{font-size:12px;color:var(--muted)}
-.rev .tx{font-size:14px;color:#44525f}
-.rev .tags{margin-top:6px;font-size:12px;color:var(--green)}
-
-/* VIDEO REVIEW */
-.band-video h2.sec{color:#fff}
-.band-video h2.sec span{color:#ffd27a}
-.band-video .sub{color:#d6ecfb}
-.video-box{border-radius:16px;overflow:hidden;background:#000;box-shadow:0 10px 28px rgba(0,0,0,.3);margin:14px 0}
-.video-box video{width:100%;display:block;background:#000}
-.video-cap{text-align:center;color:#d6ecfb;font-size:13px;margin-top:4px}
-
-/* FORM */
-.form-sec{background:linear-gradient(160deg,#2b8ad4,#1a6bb0);padding:24px 16px;border-radius:16px;margin:16px 0}
-.form-sec h2{color:#fff;text-align:center;font-size:22px;margin-bottom:4px}
-.form-sec .fs-sub{color:#d6ecfb;text-align:center;font-size:14px;margin-bottom:16px}
-.form-sec input,.form-sec select,.form-sec textarea{width:100%;border:none;border-radius:10px;padding:14px;font-size:16px;margin-bottom:10px;font-family:inherit}
-.form-sec textarea{resize:vertical;min-height:60px}
-.form-note{color:#d6ecfb;font-size:12px;text-align:center;margin-top:8px}
-.ok-msg{display:none;background:#eefaf0;border:2px solid var(--green);border-radius:14px;padding:20px;text-align:center;margin:16px 0}
-.ok-msg .ic{font-size:48px}
-.ok-msg h3{color:var(--green);margin:8px 0}
-
-/* FOOTER */
-.foot{background:#223040;color:#b9c6d4;padding:24px 16px 110px;font-size:13px;text-align:center}
-.foot h4{color:#fff;margin-bottom:6px}
-.foot a{color:#8fc5ef;text-decoration:none}
-.foot .links{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center}
-
-/* FLOATING */
-.float-bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;display:flex;gap:8px;padding:8px 10px;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.12);z-index:50}
-.float-bar a{flex:1;border-radius:50px;padding:13px 4px;text-align:center;color:#fff;font-weight:800;text-decoration:none;font-size:15px}
-.fb-call{background:var(--green)}
-.fb-zalo{background:var(--blue)}
-.fb-order{background:linear-gradient(90deg,#ff8a3d,#ff5e2f);flex:1.4}
-.float-side{position:fixed;right:10px;bottom:76px;z-index:49;display:flex;flex-direction:column;gap:10px}
-.float-side a{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;box-shadow:0 4px 12px rgba(0,0,0,.25);text-decoration:none}
-.fs-call{background:var(--green);animation:pulse 1.4s infinite}
-.fs-zalo{background:var(--blue)}
-.fs-mess{background:#0084ff}
-@media(min-width:521px){.float-side{right:calc(50% - 260px + 10px)}}
-.ph-img{background:repeating-linear-gradient(45deg,#dbe9f4,#dbe9f4 12px,#e9f3fb 12px,#e9f3fb 24px);display:flex;align-items:center;justify-content:center;color:#7fa8c9;font-size:14px;font-weight:600;min-height:220px;text-align:center;padding:20px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meyem Dentikid — Xịt răng miệng cho bé từ 1 tuổi | Medi GreenCare</title>
+  <meta name="description" content="Meyem Dentikid — xịt răng miệng dịu nhẹ với Xylitol, Postbiotic, trà xanh & fluoride. Hỗ trợ phòng ngừa sâu răng và chăm sóc răng miệng hằng ngày cho bé từ 1 tuổi.">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="wrap">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="badge-row">
-      <img class="brand-logo" src="img/logo.png" alt="GreenCare"
-           onerror="this.outerHTML='&lt;span class=\'brand-txt\'&gt;Green&lt;b&gt;Care&lt;/b&gt;&lt;/span&gt;'">
-      <span class="badge-top">🔥 ĐANG BÁN CHẠY #1</span>
+<div class="progress" id="progress"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="brand" href="#top">
+      <img src="img/logo.png" alt="Medi GreenCare">
+      <span class="brand-tx"><b>Meyem</b> Dentikid</span>
+    </a>
+    <nav class="nav">
+      <a href="#dau-hieu">Dấu hiệu</a>
+      <a href="#giai-phap">Giải pháp</a>
+      <a href="#so-sanh">So sánh</a>
+      <a href="#cach-dung">Cách dùng</a>
+    </nav>
+    <a href="#order" class="btn btn-sm">Đặt mua</a>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+
+    <span class="eyebrow reveal">XỊT RĂNG MIỆNG · CHO BÉ TỪ 1 TUỔI</span>
+    <h1 class="reveal" style="--d:.05s">Răng sữa khoẻ,<br><em>tuổi lớn khôn</em> trọn vẹn.</h1>
+    <p class="lead reveal" style="--d:.1s">Không cần chải, không cần súc. Chỉ 1–2 lần xịt mỗi ngày, Meyem Dentikid cùng mẹ chăm sóc khoang miệng và hỗ trợ bảo vệ men răng sữa cho bé.</p>
+
+    <!-- 👉 ẢNH HERO: muốn thêm ảnh thì copy thêm 1 dòng <img src="img/ten-anh.jpg" alt="..."> vào trong .slides -->
+    <figure class="hero-poster reveal" style="--d:.15s">
+      <div class="slider" id="heroSlider">
+        <div class="slides">
+          <img src="img/hero-poster.jpg" alt="Meyem Dentikid — xịt răng miệng chống sâu răng cho trẻ từ 1 tuổi">
+		<img src="img/anh2.jpg" alt="...">
+		<img src="img/anh3.jpg" alt="...">
+		<img src="img/anh4.jpg" alt="...">
+        </div>
+        <button class="s-arrow s-prev" type="button" aria-label="Ảnh trước">‹</button>
+        <button class="s-arrow s-next" type="button" aria-label="Ảnh sau">›</button>
+        <div class="s-dots" aria-hidden="true"></div>
+      </div>
+    </figure>
+
+    <div class="hero-chips reveal" style="--d:.2s">
+      <span class="chip">🌿 Không cay</span>
+      <span class="chip">🚫 Không cồn</span>
+      <span class="chip">🍇 Hương nho</span>
+      <span class="chip">🌱 Sản xuất tại VN</span>
     </div>
-    <h1>Meyem <span>Dentikid</span></h1>
-    <div class="tag">Xịt răng miệng chống sâu răng • Cho bé từ 1 tuổi</div>
-    <div class="hero-img">
-      <div class="slider" id="heroSlider"></div>
-      <button class="nav prev" id="heroPrev" type="button" aria-label="Ảnh trước">‹</button>
-      <button class="nav next" id="heroNext" type="button" aria-label="Ảnh sau">›</button>
-      <div class="dots" id="heroDots"></div>
+
+    <div class="price-row reveal" style="--d:.25s">
+      <span class="p-old">200.000đ</span>
+      <span class="p-new">139.000đ</span>
+      <span class="p-off">-30%</span>
     </div>
-    <div class="price-box">
-      <span class="price-old">200.000đ</span>
-      <span class="price-new">139.000đ</span>
-      <span class="price-off">-30% OFF</span>
+    <div class="promo reveal" style="--d:.27s">
+      <span class="promo-dot"></span>
+      Ưu đãi −30% kết thúc sau <b data-cd>29:00</b>
     </div>
-    <a href="#order" class="btn btn-cta">🛒 ĐẶT MUA NGAY</a>
+    <a href="#order" class="btn btn-lg reveal" style="--d:.3s">Đặt mua ngay</a>
+    <p class="sub-note reveal" style="--d:.32s">Miễn phí giao hàng từ 2 chai · Kiểm tra hàng trước khi thanh toán</p>
+
+    <div class="proof reveal" style="--d:.34s">
+      <span><b class="star">★ 4.9/5</b> đánh giá</span>
+      <span><b>1.200+</b> mẹ tin dùng</span>
+      <span>🚚 Giao hàng toàn quốc</span>
+      <span>📦 Kiểm tra hàng trước khi trả tiền</span>
+    </div>
+
+    <!-- 👉 ẢNH/VIDEO KHỐI HERO: thay .media-empty bằng <img src="img/..."> hoặc <video src="img/..."> -->
+    <figure class="media reveal" style="--d:.35s">
+      <video src="img/hero.mp4" autoplay muted loop playsinline preload="auto"></video>
+    </figure>
   </section>
 
-  <!-- SOCIAL PROOF -->
-  <section class="proof">
-    <div class="item"><div class="num">4.9/5</div><div class="stars">★★★★★</div></div>
-    <div class="item"><div class="num">1500+</div><div class="lbl">Đã bán</div></div>
-    <div class="item"><div class="num">1000+</div><div class="lbl">Mẹ tin dùng</div></div>
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Bé chải không sạch, xịt bù mỗi ngày</span><i>✦</i>
+      <span>Xylitol &amp; Postbiotic</span><i>✦</i>
+      <span>Trà xanh kháng khuẩn</span><i>✦</i>
+      <span>Fluoride bảo vệ men răng</span><i>✦</i>
+      <span>Không cay · Không cồn</span><i>✦</i>
+      <span>Bé chải không sạch, xịt bù mỗi ngày</span><i>✦</i>
+      <span>Xylitol &amp; Postbiotic</span><i>✦</i>
+      <span>Trà xanh kháng khuẩn</span><i>✦</i>
+      <span>Fluoride bảo vệ men răng</span><i>✦</i>
+      <span>Không cay · Không cồn</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ===== NHẬN BIẾT & PHÒNG NGỪA (gộp 01 + 02) ===== -->
+  <section class="sec signs" id="dau-hieu">
+    <span class="tag reveal">01 · NHẬN BIẾT &amp; PHÒNG NGỪA</span>
+    <h2 class="reveal">Nhận ra sớm,<br><em>hiểu để phòng</em></h2>
+    <p class="sub reveal">Răng sữa mỏng men, dễ bị axit ăn mòn. Biết 6 dấu hiệu và 4 bước hình thành sâu răng là mẹ đã phòng được một nửa.</p>
+
+    <div class="sign-pills">
+      <div class="sign-pill reveal"><span>⚪</span>Đốm trắng trên răng</div>
+      <div class="sign-pill reveal" style="--d:.04s"><span>🟤</span>Mảng vàng nâu</div>
+      <div class="sign-pill reveal" style="--d:.08s"><span>😖</span>Đau khi ăn</div>
+      <div class="sign-pill reveal" style="--d:.12s"><span>😮‍💨</span>Hơi thở có mùi</div>
+      <div class="sign-pill reveal" style="--d:.16s"><span>😢</span>Quấy khóc, bỏ ăn</div>
+      <div class="sign-pill reveal" style="--d:.2s"><span>🦷</span>Lỗ sâu nhỏ</div>
+    </div>
+
+    <h3 class="mini-head reveal">Sâu răng hình thành qua 4 bước</h3>
+    <div class="steps-strip">
+      <div class="ss reveal"><span>1</span><b>Ăn ngọt</b></div>
+      <div class="ss reveal" style="--d:.05s"><span>2</span><b>Mảng bám</b></div>
+      <div class="ss reveal" style="--d:.1s"><span>3</span><b>Axit mòn men</b></div>
+      <div class="ss reveal" style="--d:.15s"><span>4</span><b>Lỗ sâu</b></div>
+    </div>
+
+    <!-- 👉 ẢNH KHỐI NHẬN BIẾT -->
+    <figure class="media reveal">
+      <img src="img/hinh-thanh.jpg" alt="Minh hoạ mảng bám và men răng">
+    </figure>
+
+    <p class="foot-note reveal">Sâu răng không tự khỏi — chăm sóc răng miệng đều mỗi ngày là cách phòng rẻ nhất.</p>
   </section>
 
-  <!-- PROBLEM -->
-  <section class="band band-prob">
-    <h2 class="sec">Mẹ có đang <span>lo lắng</span>?</h2>
-    <p class="sub">Những nỗi lo quen thuộc của bố mẹ có con nhỏ</p>
-    <ul class="prob-list">
-      <li>😣 Bé <b>lười đánh răng</b>, cứ đến giờ là khóc, trốn, ngậm bàn chải.</li>
-      <li>🍭 Bé <b>mê đồ ngọt, bánh kẹo</b> — men răng dễ bị bào mòn, sâu răng sớm.</li>
-      <li>🦷 Răng bé <b>xuất hiện đốm đen, ố vàng</b>, hơi thở có mùi.</li>
-      <li>💊 Kem đánh răng người lớn <b>quá cay</b>, bé nuốt phải lại không an toàn.</li>
+  <!-- ===== NỖI ĐAU ===== -->
+  <section class="sec pains" id="noi-dau">
+    <span class="tag tag-coral reveal">02 · HỆ QUẢ</span>
+    <h2 class="reveal">Một lỗ sâu nhỏ,<br><em>ba nỗi đau lớn</em> của cả nhà</h2>
+
+    <article class="pain reveal">
+      <figure><img src="img/pain-dau.webp" alt="Bé đau răng" loading="lazy"></figure>
+      <div class="pain-body">
+        <span class="pain-k">Nỗi đau thể chất</span>
+        <h3>Sự thật phũ phàng: con bạn có đang âm thầm chịu đựng những cơn đau răng này mỗi ngày không?</h3>
+        <p>Những cơn đau nhức răng sâu khiến bé khó ăn, khó ngủ, quấy khóc cả đêm. Bé còn nhỏ, chưa biết nói “con bị đau răng” — chỉ biết bỏ bữa và ôm má.</p>
+      </div>
+    </article>
+
+    <article class="pain reveal">
+      <figure><img src="img/pain-tutin.webp" alt="Răng sâu của trẻ" loading="lazy"></figure>
+      <div class="pain-body">
+        <span class="pain-k">Nỗi đau tinh thần</span>
+        <h3>Răng sâu không chỉ đau, mà còn làm con mất tự tin.</h3>
+        <p>Răng xỉn màu, hơi thở có mùi khiến bé ngại cười, ngại chơi cùng bạn bè. Những năm tháng tuổi thơ lẽ ra trong veo, lại lặng lẽ thu mình.</p>
+      </div>
+    </article>
+
+    <article class="pain reveal">
+      <figure><img src="img/pain-nhakhoa.webp" alt="Đưa bé đi nha khoa" loading="lazy"></figure>
+      <div class="pain-body">
+        <span class="pain-k">Nỗi đau tài chính &amp; thời gian</span>
+        <h3>Đưa con đi nha khoa một lần, bố mẹ mệt cả tuần.</h3>
+        <p>Bé sợ ghế nha, khóc lóc, mẹ phải xin nghỉ làm. Chi phí trám răng, nhổ răng, thậm chí là điều trị tủy với răng sữa — cộng lại chẳng hề nhỏ.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== GIẢI PHÁP + LỢI ÍCH + THÀNH PHẦN (gộp) ===== -->
+  <section class="sec solution" id="giai-phap">
+    <span class="tag reveal">03 · GIẢI PHÁP</span>
+    <h2 class="reveal">Xịt 1–2 lần mỗi ngày<br><em>thay cuộc chiến đánh răng</em></h2>
+    <p class="sub reveal">Bé không sợ, mẹ không vất vả — chỉ 30 giây mỗi ngày.</p>
+
+    <figure class="shot reveal">
+      <img src="img/solution-spray.webp" alt="Mẹ xịt răng miệng Meyem Dentikid cho bé" loading="lazy">
+      <figcaption>Dễ dùng đến mức bé tự đòi “xịt răng” mỗi tối.</figcaption>
+    </figure>
+
+    <ul class="quick">
+      <li class="reveal"><b>Không cần chải, không cần súc</b> — xịt trực tiếp, không nhổ.</li>
+      <li class="reveal" style="--d:.06s"><b>1–2 lần mỗi ngày</b> — sau ăn hoặc trước ngủ, 30 giây.</li>
+      <li class="reveal" style="--d:.12s"><b>Dịu nhẹ từ 1 tuổi</b> — không cay, không cồn.</li>
     </ul>
-  </section>
 
-  <!-- SOLUTION / FEATURES -->
-  <section class="band band-sol">
-    <h2 class="sec">Giải pháp <span>dịu nhẹ</span> cho răng bé</h2>
-    <p class="sub">Chỉ cần xịt, tiện lợi - không cần súc lại, bé hợp tác, mẹ an tâm</p>
-    <div class="feats">
-      <div class="feat"><div class="ic">🦷</div><div class="t">Chống sâu răng</div><div class="d">Xylitol &amp; NaF hỗ trợ ngừa sâu răng cho trẻ từ 1 tuổi</div></div>
-      <div class="feat"><div class="ic">✨</div><div class="t">Ngừa mảng bám</div><div class="d">Hỗ trợ hạn chế mảng bám, giảm hôi miệng</div></div>
-      <div class="feat"><div class="ic">🍇</div><div class="t">Hương nho tự nhiên</div><div class="d">Thơm ngon, dễ chịu, bé thích</div></div>
-      <div class="feat"><div class="ic">👶</div><div class="t">An toàn cho bé</div><div class="d">Không cay, không cồn, dùng được hằng ngày</div></div>
-    </div>
-  </section>
-
-  <!-- COMPARE -->
-  <section class="band band-cmp">
-    <h2 class="sec">Vì sao chọn <span>Xịt</span> thay vì cách khác?</h2>
-    <table class="cmp">
-      <tr><th>Tiêu chí</th><th>Xịt của bé</th><th>Cách thường</th></tr>
-      <tr><td>Bé hợp tác, không khóc</td><td class="yes">✓</td><td class="no">✕</td></tr>
-      <tr><td>Không cay, nuốt được</td><td class="yes">✓</td><td class="no">✕</td></tr>
-      <tr><td>Dùng mọi lúc, mọi nơi</td><td class="yes">✓</td><td class="no">✕</td></tr>
-      <tr><td>Hương vị bé thích</td><td class="yes">✓</td><td class="no">✕</td></tr>
-      <tr><td>Không cần súc lại</td><td class="yes">✓</td><td class="no">✕</td></tr>
-      <tr><td>Hỗ trợ ngừa sâu răng</td><td class="yes">✓</td><td>Tùy</td></tr>
-    </table>
-  </section>
-
-  <!-- THÀNH PHẦN -->
-  <section class="band band-ing">
-    <h2 class="sec">Thành phần <span>lành tính</span></h2>
-    <p class="sub">An toàn - Hiệu quả - Thảo dược tự nhiên</p>
-    <div class="feats">
-      <div class="feat"><div class="ic">🌿</div><div class="t">Chiết xuất trà xanh</div><div class="d">Kháng khuẩn, chống viêm, bảo vệ răng miệng</div></div>
-      <div class="feat"><div class="ic">🧬</div><div class="t">Bột Postbiotic</div><div class="d">Cân bằng hệ vi sinh, ức chế vi khuẩn gây sâu răng</div></div>
-      <div class="feat"><div class="ic">🛡️</div><div class="t">NaF (Fluoride)</div><div class="d">Bảo vệ men răng, phòng ngừa sâu răng hiệu quả</div></div>
-      <div class="feat"><div class="ic">🍬</div><div class="t">Xylitol</div><div class="d">Hỗ trợ giảm hôi miệng, chăm sóc răng miệng</div></div>
-    </div>
-    <div class="info" style="margin-top:12px">
-      <div class="row"><div class="k">Thành phần đầy đủ</div><div>Chiết xuất trà xanh, Bột Postbiotic, NaF, Xylitol, Glycerin, PEG-40 Hydrogenated Castor Oil, Tinh dầu hương nhu tía, Natri benzoate, EDTA, Hương dâu/hương nho, Nước tinh khiết vừa đủ.</div></div>
-    </div>
-
-  </section>
-
-  <!-- INFO BLOCK -->
-  <section class="band band-info">
-    <h2 class="sec">Thông tin <span>sản phẩm</span></h2>
-    <div class="info">
-      <div class="row"><div class="k">Tên sản phẩm</div><div>Xịt răng miệng Meyem Dentikid</div></div>
-      <div class="row"><div class="k">Dung tích</div><div>30ml / chai</div></div>
-      <div class="row"><div class="k">Đối tượng</div><div>Trẻ từ 1 tuổi trở lên &amp; cả gia đình</div></div>
-      <div class="row"><div class="k">Hương vị</div><div>Hương nho tự nhiên, không cay, không cồn</div></div>
-      <div class="row"><div class="k">Thương hiệu</div><div>Meyem - Health Assurance Care</div></div>
-    </div>
-
-  </section>
-
-  <!-- CÁCH DÙNG -->
-  <section class="band band-use">
-    <h2 class="sec">Cách dùng <span>&amp; bảo quản</span></h2>
-    <div class="info">
-      <div class="row"><div class="k">Người lớn</div><div>Xịt 3-4 lần/ngày. Có thể dùng sau mỗi 2 giờ khi cần.</div></div>
-      <div class="row"><div class="k">Trẻ từ 1 tuổi</div><div>Xịt 1-2 lần theo hướng dẫn của dược sĩ hoặc bác sĩ chuyên môn.</div></div>
-      <div class="row"><div class="k">Trẻ dưới 1 tuổi</div><div>Sử dụng theo chỉ định của bác sĩ hoặc chuyên gia y tế.</div></div>
-      <div class="row"><div class="k">Bảo quản</div><div>Nơi khô ráo, thoáng mát, tránh ánh nắng. Đậy kín nắp, nhiệt độ ≤ 30°C.</div></div>
-    </div>
-
-  </section>
-
-  <!-- VIDEO REVIEW -->
-  <section class="band band-video">
-    <h2 class="sec">Video <span>review sản phẩm</span></h2>
-    <p class="sub">Trải nghiệm thực tế của mẹ và bé</p>
-    <div class="video-box">
-      <video controls preload="metadata" playsinline poster="img/anhchinh.jpg">
-        <source src="img/review.mp4" type="video/mp4">
-        Trình duyệt của bạn không hỗ trợ phát video.
-      </video>
-    </div>
-    <p class="video-cap">▶ Nhấn để xem bé dùng Meyem Dentikid</p>
-  </section>
-
-  <!-- COMBO -->
-  <section class="band band-combo">
-    <h2 class="sec">Chọn <span>combo tiết kiệm</span></h2>
-    <p class="sub">Mua càng nhiều, giá càng tốt + freeship</p>
-
-    <div class="combo">
-      <h3>🎁 Combo 1 — Dùng thử</h3>
-      <div class="cp"><span class="n">139.000đ</span><span class="o">200.000đ</span></div>
-      <ul><li>01 chai xịt chống sâu răng</li><li>Phí ship: 10.000đ</li></ul>
-      <a href="#order" class="btn btn-cta" style="padding:12px;font-size:16px">Chọn combo này</a>
-    </div>
-
-    <div class="combo hot">
-      <span class="flag">⭐ BÁN CHẠY NHẤT</span>
-      <h3>🎁 Combo 2 — Tiết kiệm</h3>
-      <div class="cp"><span class="n">259.000đ</span><span class="o">400.000đ</span></div>
-      <ul><li>02 chai xịt chống sâu răng</li><li>🚚 MIỄN PHÍ vận chuyển</li><li>Tiết kiệm 141.000đ</li></ul>
-      <a href="#order" class="btn btn-cta" style="padding:12px;font-size:16px">Chọn combo này</a>
-    </div>
-
-  </section>
-
-  <!-- COUNTDOWN -->
-  <section class="band band-urgency">
-    <div class="cd-wrap">
-      <div class="ttl">⏰ Ưu đãi kết thúc sau</div>
-      <div class="cd">
-        <div class="u"><b id="cd-h">00</b><span>Giờ</span></div>
-        <div class="u"><b id="cd-m">00</b><span>Phút</span></div>
-        <div class="u"><b id="cd-s">00</b><span>Giây</span></div>
+    <div class="mech">
+      <h3 class="reveal">Cơ chế — 4 tác động cùng lúc</h3>
+      <div class="mech-grid compact">
+        <span class="mech-chip reveal">🦠 Ức chế vi khuẩn</span>
+        <span class="mech-chip reveal" style="--d:.05s">🧼 Sạch mảng bám</span>
+        <span class="mech-chip reveal" style="--d:.1s">🛡️ Củng cố men răng</span>
+        <span class="mech-chip reveal" style="--d:.15s">🌬️ Thơm mát hơi thở</span>
       </div>
     </div>
-    <p class="scarce">🔥 Chỉ còn <b id="slots">38</b> suất ưu đãi cuối cùng!</p>
 
-    <!-- GUARANTEE -->
-    <h2 class="sec">Cam kết với <span>khách hàng</span></h2>
-    <div class="guar">
-      <div class="g"><div class="ic">✅</div><div class="t">Hàng chính hãng 100%</div></div>
-      <div class="g"><div class="ic">💵</div><div class="t">Kiểm tra, nhận hàng mới trả tiền (COD)</div></div>
-      <div class="g"><div class="ic">🔄</div><div class="t">Đổi trả trong 3 ngày</div></div>
-      <div class="g"><div class="ic">🚚</div><div class="t">Giao hàng toàn quốc 2-5 ngày</div></div>
+    <!-- 👉 ẢNH/VIDEO TRƯỚC – SAU (tràn viền) -->
+    <figure class="media bleed reveal">
+      <div class="media-empty">
+        <div class="media-ico">🖼</div>
+        <p class="media-label">Ảnh / GIF: trước và sau khi xịt</p>
+        <p class="media-hint">Thay khối này bằng &lt;img&gt; hoặc &lt;video&gt; · gợi ý 1080×810</p>
+      </div>
+    </figure>
+
+    <div class="subblock">
+      <span class="mini-tag reveal">LỢI ÍCH</span>
+      <h3 class="subhead reveal">Một chai xịt,<br><em>chăm sóc toàn diện</em></h3>
+
+      <div class="ben-chips">
+        <span class="reveal">💧 Làm sạch khoang miệng</span>
+        <span class="reveal" style="--d:.04s">🛡️ Ngăn mảng bám</span>
+        <span class="reveal" style="--d:.08s">🦷 Giảm nguy cơ sâu răng</span>
+        <span class="reveal" style="--d:.12s">⚖️ Cân bằng môi trường miệng</span>
+        <span class="reveal" style="--d:.16s">✨ Bảo vệ men răng</span>
+        <span class="reveal" style="--d:.2s">🤍 Chăm sóc nướu</span>
+      </div>
     </div>
 
-  </section>
+    <div class="subblock">
+      <span class="mini-tag reveal">THÀNH PHẦN</span>
+      <h3 class="subhead reveal">Thành phần nào,<br><em>tác dụng đó</em></h3>
 
-  <!-- REVIEWS -->
-  <section class="band band-review">
-    <h2 class="sec">Mẹ bỉm <span>nói gì</span>?</h2>
-    <div class="rv-sum">
-      <div class="big">4.9/5</div>
-      <div class="stars">★★★★★</div>
-      <div style="color:var(--muted);font-size:13px">Dựa trên 700+ đánh giá</div>
+      <div class="ing-list">
+        <div class="ing-row reveal"><span>🍬</span><b>Xylitol</b><i></i><em>Ngăn sâu răng · giảm mảng bám</em></div>
+        <div class="ing-row reveal" style="--d:.04s"><span>🦠</span><b>Postbiotic</b><i></i><em>Ức chế vi khuẩn · cân bằng vi sinh</em></div>
+        <div class="ing-row reveal" style="--d:.08s"><span>🍃</span><b>Trà xanh</b><i></i><em>Kháng khuẩn · chống viêm</em></div>
+        <div class="ing-row reveal" style="--d:.12s"><span>🛡️</span><b>NaF (Fluoride)</b><i></i><em>Củng cố men răng</em></div>
+        <div class="ing-row reveal" style="--d:.16s"><span>🌺</span><b>Hương như tía</b><i></i><em>Thơm miệng · giảm hôi miệng</em></div>
+      </div>
+
+      <details class="ing-more reveal">
+        <summary>Xem đầy đủ danh sách thành phần</summary>
+        <p>Chiết xuất trà xanh, Postbiotic, NaF (Fluoride), Xylitol, Glycerin, PEG-40 Hydrogenated Castor Oil, Tinh dầu hương như tía, Natri benzoat, EDTA, Hương thơm, Nước tinh khiết.</p>
+        <p>Dung tích 30 ml · Dạng xịt · Sản xuất tại Việt Nam.</p>
+      </details>
+
+      <!-- 👉 ẢNH KHỐI THÀNH PHẦN -->
+      <figure class="media reveal">
+        <div class="media-empty">
+          <div class="media-ico">🖼</div>
+          <p class="media-label">Ảnh: cận cảnh chai &amp; bao bì sản phẩm</p>
+          <p class="media-hint">Thay khối này bằng &lt;img&gt; · gợi ý 900×600</p>
+        </div>
+      </figure>
     </div>
 
-    <div class="rev">
-      <div class="top"><div class="av">H</div><div><div class="nm">Mẹ Hương</div><div class="tm">2 ngày trước</div></div></div>
-      <div class="tx">Bé nhà mình 3 tuổi, trước ghét đánh răng lắm. Giờ cứ đòi xịt vì thơm, hợp tác hẳn. Mẹ nhàn.</div>
-      <div class="tags">✓ Bé thích • ✓ Không cay • ✓ Giao nhanh</div>
-    </div>
-    <div class="rev">
-      <div class="top"><div class="av">T</div><div><div class="nm">Mẹ Thảo</div><div class="tm">5 ngày trước</div></div></div>
-      <div class="tx">Mùi trái cây dễ chịu, bé nuốt cũng không sao nên mình yên tâm. Đóng gói cẩn thận, shop tư vấn nhiệt tình.</div>
-      <div class="tags">✓ An toàn • ✓ Đóng gói kỹ • ✓ Tư vấn tốt</div>
-    </div>
-    <div class="rev">
-      <div class="top"><div class="av">L</div><div><div class="nm">Mẹ Linh</div><div class="tm">1 tuần trước</div></div></div>
-      <div class="tx">Mua combo 2 chai cho 2 bé. Dùng tiện, mang đi học cũng được. Sẽ ủng hộ tiếp.</div>
-      <div class="tags">✓ Tiện lợi • ✓ Đáng mua</div>
-    </div>
-
-    <!-- ORDER FORM -->
-    <section class="form-sec" id="order">
-      <h2>📝 ĐẶT HÀNG NGAY</h2>
-      <p class="fs-sub">Để lại thông tin, shop gọi xác nhận trong 5 phút</p>
-      <form id="orderForm">
-        <input type="text" name="name" placeholder="Họ và tên *" required>
-        <input type="tel" name="phone" placeholder="Số điện thoại *" required pattern="[0-9]{9,11}">
-        <input type="text" name="address" placeholder="Địa chỉ nhận hàng *" required>
-        <select name="combo" required>
-          <option value="">-- Chọn combo --</option>
-          <option value="combo1">Combo 1 — 01 chai (139.000đ + 10.000đ ship)</option>
-          <option value="combo2">Combo 2 — 02 chai (259.000đ) • Freeship</option>
-        </select>
-        <textarea name="note" placeholder="Ghi chú (không bắt buộc)"></textarea>
-        <button type="submit" class="btn btn-cta">🛒 CHỐT ĐƠN — THANH TOÁN KHI NHẬN HÀNG</button>
-        <p class="form-note">🔒 Thông tin của bạn được bảo mật. Giao hàng COD toàn quốc.</p>
-      </form>
-    </section>
-
-    <div class="ok-msg" id="okMsg">
-      <div class="ic">🎉</div>
-      <h3>ĐẶT HÀNG THÀNH CÔNG!</h3>
-      <p>Cảm ơn bạn. Shop sẽ gọi xác nhận trong ít phút. Hàng giao 2-5 ngày, thanh toán khi nhận.</p>
+    <div class="cta-block reveal">
+      <a href="#order" class="btn btn-lg">Đặt hàng ngay — bảo vệ răng sữa cho bé</a>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="foot">
-    <h4>MEDI GREEN CARE</h4>
-    <p>Hotline: <a href="tel:0868685616">0868.685.616</a></p>
-    <div class="links">
-      <a href="#">Liên hệ</a>
-      <a href="#">Chính sách bảo mật</a>
-      <a href="#">Đổi trả &amp; vận chuyển</a>
-      <a href="#">Điều khoản</a>
+  <!-- ===== SO SÁNH (3 cột) ===== -->
+  <section class="sec compare" id="so-sanh">
+    <span class="tag reveal">04 · SO SÁNH</span>
+    <h2 class="reveal">So sánh nhanh<br><em>ba cách chăm sóc răng miệng</em></h2>
+    <p class="sub reveal">Mỗi cách đều có ưu điểm riêng — nhưng với bé nhỏ chưa hợp tác, xịt Dentikid là lựa chọn dễ dàng nhất.</p>
+
+    <div class="cmp3">
+      <article class="cmp3-col reveal">
+        <div class="cmp3-head">Đánh răng<br>truyền thống</div>
+        <ul>
+          <li>Bé lười, khó hợp tác</li>
+          <li>Dễ đánh qua loa</li>
+          <li>Cần nhiều kiên nhẫn</li>
+          <li>Không phải bé nào cũng chịu</li>
+        </ul>
+      </article>
+
+      <article class="cmp3-col reveal" style="--d:.06s">
+        <div class="cmp3-head">Đi<br>nha khoa</div>
+        <ul>
+          <li>Bé sợ bác sĩ, dụng cụ</li>
+          <li>Tốn thời gian, chi phí</li>
+          <li>Chỉ xử lý khi đã có vấn đề</li>
+          <li>Khó khám thường xuyên</li>
+        </ul>
+      </article>
+
+      <article class="cmp3-col win reveal" style="--d:.12s">
+        <div class="cmp3-head">👑 Meyem<br>Dentikid</div>
+        <ul>
+          <li>Xịt tiện lợi, bé dễ thích</li>
+          <li>Hỗ trợ bảo vệ men răng, giảm nguy cơ sâu</li>
+          <li>Thơm mát hơi thở mỗi ngày</li>
+          <li>Chăm sóc được cả khi bé không hợp tác</li>
+        </ul>
+      </article>
     </div>
-    <p style="margin-top:12px;opacity:.6;font-size:11px">* Sản phẩm không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.</p>
+
+    <p class="cmp3-foot reveal">💚 Meyem Dentikid — giải pháp chăm sóc răng miệng hiện đại cho bé yêu!</p>
+
+    <!-- 👉 ẢNH SO SÁNH: bấm vào ảnh để xem bản đầy đủ -->
+    <figure class="media reveal">
+      <a href="img/so-sanh.jpg" target="_blank" rel="noopener">
+        <img src="img/so-sanh.jpg" alt="So sánh ba cách chăm sóc răng miệng cho bé: đánh răng truyền thống, đi nha khoa và Meyem Dentikid" loading="lazy">
+      </a>
+    </figure>
+  </section>
+
+  <!-- ===== CÁCH DÙNG ===== -->
+  <section class="sec usage" id="cach-dung">
+    <span class="tag reveal">05 · SỬ DỤNG</span>
+    <h2 class="reveal">Cách dùng &amp; bảo quản<br><em>tiện lợi, an toàn</em></h2>
+
+    <div class="use-grid">
+      <div class="use-item reveal">
+        <span class="use-ico">👩</span>
+        <h4>Người lớn</h4>
+        <p>Lắc đều, xịt 1–2 lần/ngày trực tiếp vào khoang miệng, sau bữa ăn hoặc trước khi ngủ.</p>
+      </div>
+      <div class="use-item reveal" style="--d:.06s">
+        <span class="use-ico">👶</span>
+        <h4>Trẻ từ 1 tuổi</h4>
+        <p>Xịt 1–2 lần/ngày, phù hợp dùng hằng ngày. An toàn khi bé chưa biết súc miệng.</p>
+      </div>
+      <div class="use-item reveal" style="--d:.12s">
+        <span class="use-ico">🫙</span>
+        <h4>Bảo quản</h4>
+        <p>Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp; đậy kín nắp; dưới 30°C.</p>
+      </div>
+    </div>
+
+    <!-- 👉 ẢNH KHỐI CÁCH DÙNG -->
+    <figure class="media reveal">
+      <div class="media-empty">
+        <div class="media-ico">🎬</div>
+        <p class="media-label">Video thao tác: lắc chai — xịt — bé hợp tác</p>
+        <p class="media-hint">Thay khối này bằng &lt;video&gt; hoặc &lt;img&gt; · gợi ý 900×600</p>
+      </div>
+    </figure>
+  </section>
+
+  <!-- ===== KẾT QUẢ (ảnh tràn viền, chữ đè) ===== -->
+  <section class="sec result">
+    <span class="tag reveal">06 · MINH HOẠ</span>
+    <h2 class="reveal">Răng sữa trước &amp; sau<br><em>khi chăm sóc</em> đều đặn</h2>
+
+    <figure class="bleed-shot reveal">
+      <img src="img/result-beforeafter.webp" alt="Minh hoạ răng sữa trước và sau chăm sóc" loading="lazy">
+      <figcaption><b>Mẹ kiên trì mỗi ngày, bé vui cười mỗi đêm.</b>Kết quả còn tuỳ cơ địa từng bé.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ===== PHẢN HỒI ===== -->
+  <section class="sec reviews" id="phan-hoi">
+    <span class="tag reveal">07 · TỪ MẸ BỈM</span>
+    <h2 class="reveal">Mẹ nói gì sau<br><em>những tuần đầu</em> dùng Dentikid?</h2>
+    <p class="sub reveal">Một chai xịt thay cho những buổi tối “vật lộn” — nghe đơn giản, mà đổi cả nếp nhà.</p>
+
+    <div class="rev-list">
+      <article class="rev reveal">
+        <div class="rev-head">
+          <span class="avatar av-1">TL</span>
+          <div class="rev-who"><b>Chị Thu Lan</b><small>Hà Nội · Bé Cu 2 tuổi</small></div>
+          <span class="rev-stars">★★★★★</span>
+        </div>
+        <p>Trước đây mỗi tối đánh răng cho con là cả nhà như đánh trận. Từ hôm có chai xịt, con tự đòi “xịt răng” trước khi ngủ. Mẹ nhàn hẳn, hơi thở bé cũng thơm mát hơn.</p>
+        <img class="rev-img" src="img/review-mom.webp" alt="Mẹ xịt răng cho bé trước giờ ngủ">
+        <span class="rev-when">2 tuần trước</span>
+      </article>
+
+      <article class="rev reveal" style="--d:.06s">
+        <div class="rev-head">
+          <span class="avatar av-2">NH</span>
+          <div class="rev-who"><b>Chị Ngọc Hân</b><small>TP.HCM · Bé Bông 4 tuổi</small></div>
+          <span class="rev-stars">★★★★★</span>
+        </div>
+        <p>Bé nhà mình lười chải, toàn ngậm nước. Mình xịt Dentikid sau bữa ăn cho chắc, mùi nho nhẹ bé không chê. Đóng gói kỹ, giao nhanh, mẹ rất ưng.</p>
+        <img class="rev-img" src="img/review-product.webp" alt="Chai xịt Meyem Dentikid nhận được">
+        <span class="rev-when">1 tháng trước</span>
+      </article>
+
+      <article class="rev reveal" style="--d:.12s">
+        <div class="rev-head">
+          <span class="avatar av-3">MT</span>
+          <div class="rev-who"><b>Anh Minh Tuấn</b><small>Đà Nẵng · Bé Bin 3 tuổi</small></div>
+          <span class="rev-stars">★★★★★</span>
+        </div>
+        <p>Nhà mình cho bé dùng đều mỗi tối, con không còn khó chịu khi mẹ kiểm tra răng. Dạng xịt tiện, đi du lịch bỏ vào balo là xong.</p>
+        <span class="rev-when">3 tuần trước</span>
+      </article>
+
+      <article class="rev reveal" style="--d:.18s">
+        <div class="rev-head">
+          <span class="avatar av-4">HY</span>
+          <div class="rev-who"><b>Chị Hải Yến</b><small>Cần Thơ · Bé Mít 1 tuổi</small></div>
+          <span class="rev-stars">★★★★★</span>
+        </div>
+        <p>Bé mới 1 tuổi chưa biết súc, dùng chai xịt này hợp lý. Mình xịt 1 lần trước khi ngủ, con nằm im cho mẹ làm, thấy nhẹ nhõm hẳn.</p>
+        <span class="rev-when">1 tuần trước</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="sec faq" id="faq">
+    <span class="tag reveal">08 · HỎI ĐÁP</span>
+    <h2 class="reveal">Mẹ thường hỏi<br><em>trước khi mua</em></h2>
+
+    <details class="q reveal" open>
+      <summary>Bé mấy tuổi dùng được Dentikid?</summary>
+      <p>Sản phẩm phù hợp cho bé từ 1 tuổi. Với trẻ nhỏ hơn, mẹ nên hỏi ý kiến bác sĩ trước khi dùng.</p>
+    </details>
+    <details class="q reveal">
+      <summary>Bé chưa biết súc miệng thì sao?</summary>
+      <p>Không sao — Dentikid dạng xịt, mẹ xịt trực tiếp vào khoang miệng, không cần súc lại và không cần nhổ nước.</p>
+    </details>
+    <details class="q reveal">
+      <summary>Mỗi ngày dùng mấy lần?</summary>
+      <p>1–2 lần mỗi ngày, vào sau bữa ăn hoặc trước khi ngủ. Nhớ lắc đều trước khi xịt.</p>
+    </details>
+    <details class="q reveal">
+      <summary>Có cần thay thế việc đánh răng không?</summary>
+      <p>Không. Đánh răng vẫn là bước chính. Dentikid bổ sung chăm sóc sau ăn và trước ngủ — nhất là với bé chưa tự đánh sạch được.</p>
+    </details>
+    <details class="q reveal">
+      <summary>Chai xịt có chứa fluoride không?</summary>
+      <p>Có, thành phần chứa NaF (fluoride) với nồng độ phù hợp cho bé từ 1 tuổi, cùng công thức không cay, không cồn.</p>
+    </details>
+    <details class="q reveal">
+      <summary>Bé đang bị sâu, đau răng thì sao?</summary>
+      <p>Dentikid là sản phẩm chăm sóc, không phải thuốc và không thay thế điều trị nha khoa. Nếu bé đã có lỗ sâu hoặc đau răng, mẹ hãy đưa bé đến bác sĩ.</p>
+    </details>
+  </section>
+
+  <!-- ===== ĐẶT HÀNG ===== -->
+  <section class="sec order" id="order">
+    <span class="tag reveal">09 · ĐẶT HÀNG</span>
+    <h2 class="reveal">Bắt đầu<br><em>nếp răng khoẻ</em> hôm nay</h2>
+    <p class="sub reveal">Điền thông tin — tư vấn viên sẽ gọi xác nhận đơn. Thanh toán khi nhận hàng.</p>
+
+    <div class="promo-box reveal">
+      <div class="pb-top">
+        <span class="pb-hurry">⚡ Nhanh lên!</span>
+        <span class="pb-slots">Chỉ còn <b data-slots>42</b> suất ưu đãi</span>
+      </div>
+      <div class="pb-track"><i id="cdBar"></i></div>
+      <div class="cd-grid">
+        <div class="cd-box"><b data-cd-d>00</b><small>Ngày</small></div>
+        <div class="cd-box"><b data-cd-h>00</b><small>Giờ</small></div>
+        <div class="cd-box"><b data-cd-m>29</b><small>Phút</small></div>
+        <div class="cd-box"><b data-cd-s>00</b><small>Giây</small></div>
+      </div>
+    </div>
+
+    <form id="orderForm" class="form reveal">
+      <label class="lab">Chọn combo</label>
+      <div class="combo">
+        <label class="combo-opt">
+          <input type="radio" name="combo" value="1 chai" checked>
+          <span class="c-name">1 chai · 30ml</span>
+          <span class="c-price">139.000đ</span>
+          <span class="c-old">200.000đ</span>
+        </label>
+        <label class="combo-opt">
+          <input type="radio" name="combo" value="2 chai (tiết kiệm hơn)">
+          <span class="c-name">2 chai · Combo</span>
+          <span class="c-price">259.000đ</span>
+          <span class="c-old">400.000đ</span>
+        </label>
+      </div>
+
+      <label class="lab" for="name">Họ tên</label>
+      <input id="name" name="name" type="text" placeholder="Mẹ/Bố tên gì ạ?" required autocomplete="name">
+
+      <label class="lab" for="phone">Số điện thoại</label>
+      <input id="phone" name="phone" type="tel" pattern="[0-9]{9,11}" placeholder="09xx xxx xxx" required autocomplete="tel">
+
+      <label class="lab" for="address">Địa chỉ nhận hàng</label>
+      <input id="address" name="address" type="text" placeholder="Số nhà, đường, phường/xã, tỉnh/thành" required autocomplete="street-address">
+
+      <label class="lab" for="note">Ghi chú (không bắt buộc)</label>
+      <textarea id="note" name="note" rows="2" placeholder="Ví dụ: bé 2 tuổi, giao sau 18h..."></textarea>
+
+      <button type="submit" class="btn btn-lg btn-wide">Đặt mua — Thanh toán khi nhận hàng</button>
+      <p class="form-note">Thông tin chỉ dùng để liên hệ giao hàng.</p>
+    </form>
+
+    <div class="thanks" id="thanks" hidden>
+      <span class="thanks-ico">✅</span>
+      <h3>Đã nhận đơn của mẹ!</h3>
+      <p>Tư vấn viên sẽ gọi xác nhận trong thời gian sớm nhất. Cảm ơn mẹ đã tin chọn Meyem Dentikid.</p>
+      <a href="#top" class="btn">Về đầu trang</a>
+    </div>
+
+    <!-- 👉 ẢNH KHỐI ĐẶT HÀNG -->
+    <figure class="media reveal">
+      <img src="img/dong-hang.jpg" alt="Set sản phẩm Meyem Dentikid giao đến tay mẹ">
+    </figure>
+  </section>
+
+  <!-- ===== CAM KẾT ===== -->
+  <section class="sec trust">
+    <span class="tag reveal">CAM KẾT</span>
+    <h2 class="reveal">Mẹ đặt hàng<br><em>an tâm tuyệt đối</em></h2>
+
+    <div class="trust-grid">
+      <div class="trust-card reveal"><span class="ti-ico">🏅</span><b>Hàng chính hãng</b><small>Medi GreenCare</small></div>
+      <div class="trust-card reveal" style="--d:.05s"><span class="ti-ico">📦</span><b>Kiểm tra trước khi nhận</b><small>Đồng kiểm với shipper</small></div>
+      <div class="trust-card reveal" style="--d:.1s"><span class="ti-ico">🚚</span><b>Freeship từ 2 chai</b><small>Giao toàn quốc</small></div>
+      <div class="trust-card reveal" style="--d:.15s"><span class="ti-ico">↩️</span><b>Đổi trả 7 ngày</b><small>Nếu lỗi từ nhà sản xuất</small></div>
+      <div class="trust-card reveal" style="--d:.2s"><span class="ti-ico">💬</span><b>Tư vấn 1-1</b><small>Nhắn là có người trả lời</small></div>
+      <div class="trust-card reveal" style="--d:.25s"><span class="ti-ico">⏱️</span><b>Giao 2–4 ngày</b><small>Nội thành nhanh hơn</small></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="ft">
+    <div class="ft-brand">
+      <img src="img/logo.png" alt="Medi GreenCare">
+      <span><b>Meyem Dentikid</b><small>Thương hiệu Medi GreenCare</small></span>
+    </div>
+    <p>Xịt răng miệng cho bé từ 1 tuổi — hỗ trợ phòng ngừa sâu răng và chăm sóc răng miệng hằng ngày.</p>
+    <p class="ft-hot">Hotline: <b>09xx xxx xxx</b> · medigreencare.shop</p>
+    <p class="ft-note">Sản phẩm không phải là thuốc và không thay thế điều trị nha khoa. Hình ảnh chỉ mang tính minh hoạ. Kết quả có thể khác nhau tuỳ cơ địa từng bé.</p>
+    <p class="ft-cp">© 2026 Medi GreenCare. All rights reserved.</p>
   </footer>
-
 </div>
 
-<!-- FLOATING SIDE BUTTONS -->
-<div class="float-side">
-  <a href="tel:0868685616" class="fs-call" title="Gọi ngay">📞</a>
-  <a href="https://zalo.me/0868685616" class="fs-zalo" title="Zalo">💬</a>
-  <a href="https://m.me/[MESSENGER]" class="fs-mess" title="Messenger">f</a>
+<!-- Thanh CTA cố định -->
+<div class="buybar" id="buybar">
+  <div class="buybar-tx">
+    <b>139.000đ</b>
+    <span>Meyem Dentikid · 30ml</span>
+  </div>
+  <a href="#order" class="btn btn-sm">Đặt mua ngay</a>
 </div>
 
-<!-- FLOATING BOTTOM BAR -->
-<div class="float-bar">
-  <a href="tel:0868685616" class="fb-call">📞 Gọi</a>
-  <a href="https://zalo.me/0868685616" class="fb-zalo">💬 Zalo</a>
-  <a href="#order" class="fb-order">🛒 Đặt hàng</a>
-</div>
-
-<script>
-// Slider ảnh hero: dots theo dõi vị trí lướt
-(function(){
-  var sl=document.getElementById('heroSlider'), dw=document.getElementById('heroDots');
-  if(!sl||!dw) return;
-
-  // === DANH SÁCH ẢNH — muốn thêm/bớt chỉ sửa ở đây ===
-  var IMAGES=[
-    'anhchinh.jpg','anh2.jpg','anh3.jpg','anh4.jpg','anh5.jpg',
-    'anh6.jpg','anh7.jpg','anh8.jpg','anh9.jpg','anh10.jpg',
-    'anh11.jpg','anh12.jpg'
-  ];
-  IMAGES.forEach(function(name,i){
-    var s=document.createElement('div'); s.className='slide';
-    var img=document.createElement('img');
-    img.src='img/'+name;
-    img.alt='Meyem Dentikid - ảnh '+(i+1);
-    img.setAttribute('draggable','false');
-    img.onerror=function(){ var ph=document.createElement('div'); ph.className='ph-img'; ph.textContent='[ẢNH '+(i+1)+' – img/'+name+']'; s.replaceChild(ph,img); };
-    s.appendChild(img);
-    sl.appendChild(s);
-  });
-
-  var slides=sl.querySelectorAll('.slide');
-  if(slides.length<2){ return; }
-  slides.forEach(function(_,i){
-    var d=document.createElement('span');
-    if(i===0) d.className='on';
-    d.addEventListener('click',function(){ sl.scrollTo({left:sl.clientWidth*i,behavior:'smooth'}); });
-    dw.appendChild(d);
-  });
-  var dots=dw.querySelectorAll('span');
-  function current(){ return Math.round(sl.scrollLeft/sl.clientWidth); }
-  sl.addEventListener('scroll',function(){
-    var i=current();
-    dots.forEach(function(d,k){ d.classList.toggle('on',k===i); });
-  });
-  function go(n){
-    var i=Math.max(0,Math.min(slides.length-1,current()+n));
-    sl.scrollTo({left:sl.clientWidth*i,behavior:'smooth'});
-  }
-  var prev=document.getElementById('heroPrev'), next=document.getElementById('heroNext');
-  if(prev) prev.addEventListener('click',function(){ go(-1); });
-  if(next) next.addEventListener('click',function(){ go(1); });
-
-  // Kéo bằng chuột trên máy tính
-  var down=false, startX=0, startScroll=0, moved=false;
-  sl.addEventListener('mousedown',function(e){
-    down=true; moved=false; startX=e.pageX; startScroll=sl.scrollLeft; sl.classList.add('dragging');
-  });
-  window.addEventListener('mousemove',function(e){
-    if(!down) return;
-    var dx=e.pageX-startX;
-    if(Math.abs(dx)>3) moved=true;
-    sl.scrollLeft=startScroll-dx;
-  });
-  window.addEventListener('mouseup',function(){
-    if(!down) return;
-    down=false; sl.classList.remove('dragging');
-    // snap về slide gần nhất
-    sl.scrollTo({left:sl.clientWidth*current(),behavior:'smooth'});
-  });
-  // chặn kéo ảnh mặc định của trình duyệt
-  sl.querySelectorAll('img').forEach(function(im){ im.setAttribute('draggable','false'); });
-  sl.addEventListener('click',function(e){ if(moved){ e.preventDefault(); } },true);
-})();
-
-// Đếm ngược: reset về 2 giờ mỗi lần tải, lưu trong phiên
-(function(){
-  var KEY='xsr_deadline';
-  var dl=sessionStorage.getItem(KEY);
-  if(!dl){ dl=Date.now()+2*60*60*1000; sessionStorage.setItem(KEY,dl); }
-  dl=parseInt(dl,10);
-  var h=document.getElementById('cd-h'),m=document.getElementById('cd-m'),s=document.getElementById('cd-s');
-  function pad(n){return n<10?'0'+n:''+n;}
-  function tick(){
-    var d=dl-Date.now();
-    if(d<=0){ dl=Date.now()+2*60*60*1000; sessionStorage.setItem(KEY,dl); d=dl-Date.now(); }
-    var hh=Math.floor(d/3600000), mm=Math.floor(d%3600000/60000), ss=Math.floor(d%60000/1000);
-    h.textContent=pad(hh); m.textContent=pad(mm); s.textContent=pad(ss);
-  }
-  tick(); setInterval(tick,1000);
-})();
-
-// Số suất giảm dần nhẹ cho sinh động
-(function(){
-  var el=document.getElementById('slots');
-  setInterval(function(){
-    var n=parseInt(el.textContent,10);
-    if(n>12 && Math.random()<0.3){ el.textContent=n-1; }
-  },15000);
-})();
-
-// Xử lý form đặt hàng
-document.getElementById('orderForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target;
-  var data={
-    name:f.name.value.trim(),
-    phone:f.phone.value.trim(),
-    address:f.address.value.trim(),
-    combo:f.combo.value,
-    note:f.note.value.trim()
-  };
-  // ===== DÁN LINK GOOGLE APPS SCRIPT (/exec) VÀO ĐÂY =====
-  var SHEET_URL='https://script.google.com/macros/s/AKfycbyxmh05ZDXKjWgBVuA5pM8FLjaAhi-ZTPQ-aWpe8tDZo0lkHOg1R6GBJTj6ILq8_ipzQg/exec';
-  // =========================================================
-
-  var btn=f.querySelector('button[type=submit]');
-  var oldLabel=btn.textContent;
-  btn.disabled=true; btn.textContent='Đang gửi...';
-
-  function showThanks(){
-    f.style.display='none';
-    document.querySelector('.form-sec h2').style.display='none';
-    document.querySelector('.form-sec .fs-sub').style.display='none';
-    var ok=document.getElementById('okMsg');
-    ok.style.display='block';
-    ok.scrollIntoView({behavior:'smooth',block:'center'});
-  }
-
-  data.time=new Date().toLocaleString('vi-VN');
-  data.product='Meyem Dentikid';
-
-  if(SHEET_URL){
-    // Gửi về Google Sheet. Dùng no-cors nên không đọc được phản hồi,
-    // coi như thành công nếu không có lỗi mạng.
-    fetch(SHEET_URL,{
-      method:'POST',
-      mode:'no-cors',
-      headers:{'Content-Type':'text/plain;charset=utf-8'},
-      body:JSON.stringify(data)
-    }).then(function(){ showThanks(); })
-      .catch(function(){
-        alert('Có lỗi khi gửi đơn. Vui lòng gọi hotline để đặt hàng giúp bạn nhé!');
-        btn.disabled=false; btn.textContent=oldLabel;
-      });
-  } else {
-    // Chưa cấu hình SHEET_URL: vẫn hiện cảm ơn, log ra console để kiểm tra.
-    console.log('ĐƠN HÀNG MỚI (chưa nối Sheet):',data);
-    showThanks();
-  }
-});
-</script>
+<script src="js/main.js"></script>
 </body>
 </html>
